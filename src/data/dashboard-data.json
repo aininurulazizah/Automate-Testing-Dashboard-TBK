@@ -1,23 +1,23 @@
 {
-  "startedAt": "2026-12-23T23:41:15.626Z",
-  "generatedAt": "2026-12-24T01:52:15.562Z",
-  "githubRunUrl": "https://github.com/aininurulazizah/Automate-Testing-WL-TBK/actions/runs/51465662824/artifacts/17726299714",
+  "startedAt": "2026-12-24T23:22:46.920Z",
+  "generatedAt": "2026-12-25T01:34:42.052Z",
+  "githubRunUrl": "https://github.com/aininurulazizah/Automate-Testing-WL-TBK/actions/runs/51685583264/artifacts/17815886351",
   "summary": {
     "total": 75,
-    "passed": 37,
-    "failed": 38,
-    "flaky": 0,
+    "passed": 38,
+    "failed": 32,
+    "flaky": 5,
     "skipped": 0,
-    "duration": 4518245,
-    "durationFormatted": "01:15:18"
+    "duration": 4400748,
+    "durationFormatted": "01:13:20"
   },
   "details": [
     {
       "title": "@aragon - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 93068,
+      "duration": 92997,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:46:08.076Z",
+      "startTime": "2026-12-24T23:27:37.237Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -25,47 +25,23 @@
       }
     },
     {
-      "title": "@ats - Test Case 1 - One Way Trip",
-      "status": "failed",
-      "duration": 22360,
-      "browser": "chromium",
-      "startTime": "2026-12-23T23:48:09.167Z",
-      "bookingCode": null,
-      "error": {
-        "summary": "Error: expect(locator).toBeVisible() failed",
-        "detail": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('section[data-wl-section-type=\"OrderDetail\"]').locator('h2:has-text(\"Detail Pesanan\")')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for locator('section[data-wl-section-type=\"OrderDetail\"]').locator('h2:has-text(\"Detail Pesanan\")')\n\n  88 |\n  89 |         for (const locator of Object.values(bookedPageElements)) {\n> 90 |             await expect(locator).toBeVisible();\n     |                                   ^\n  91 |         }\n  92 |\n  93 |         await web.validasiTotalHargaTiket(harga_tiket, jml_penumpang, expected_total_tiket, \"success-page\", site.data.BiayaLainnya);\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:90:35"
-      }
-    },
-    {
       "title": "@ats - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 93471,
+      "duration": 91517,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:50:07.234Z",
+      "startTime": "2026-12-24T23:31:21.119Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.innerText: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('ul.dsl__items li').first().locator('span.dsc__amount-value')\n\n   at ../pages/ats.js:198\n\n  196 |     async pilihJadwalPulang() {\n  197 |         const first_jadwal = await this.jadwal_card.first();\n> 198 |         const harga_tiket = await first_jadwal.locator('span.dsc__amount-value').innerText();\n      |                                                                                  ^\n  199 |         await first_jadwal.locator('button:has-text(\"Pilih\")').first().click();\n  200 |         return harga_tiket;\n  201 |     }\n    at Ats.pilihJadwalPulang (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/ats.js:198:82)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:142:37"
-      }
-    },
-    {
-      "title": "@besttrans - Test Case 1 - One Way Trip",
-      "status": "failed",
-      "duration": 94778,
-      "browser": "chromium",
-      "startTime": "2026-12-23T23:56:07.707Z",
-      "bookingCode": null,
-      "error": {
-        "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: expect(locator).not.toHaveClass(expected) failed\n\nLocator: locator('div#modal-load')\nExpected pattern: not /show/\nError: element(s) not found\n\nCall log:\n  - Expect \"not toHaveClass\" with timeout 120000ms\n  - waiting for locator('div#modal-load')\n\n   at ../pages/besttrans.js:115\n\n  113 |             await expect(loader).toHaveClass(new RegExp(loader_class), {timeout: 120000});\n  114 |         } else {\n> 115 |             await expect(loader).not.toHaveClass(new RegExp(loader_class), {timeout: 120000});\n      |                                      ^\n  116 |         }\n  117 |     }\n  118 |\n    at Besttrans.waitForLoader (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/besttrans.js:115:38)\n    at Besttrans.pilihKursi (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/besttrans.js:207:9)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:61:13"
+        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('button[data-wl-field=\"searchPath\"]')\n    - locator resolved to <button disabled type=\"submit\" data-v-36ee2c89=\"\" class=\"nyfr__submit\" data-wl-field=\"searchPath\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    159 × waiting for element to be visible, enabled and stable\n        - element is not enabled\n      - retrying click action\n        - waiting 500ms\n\n   at ../pages/ats.js:183\n\n  181 |\n  182 |     async cariTiket() {\n> 183 |         await this.cari_btn.click();\n      |                             ^\n  184 |     }\n  185 |\n  186 |     async pilihJadwal() {\n    at Ats.cariTiket (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/ats.js:183:29)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:138:23"
       }
     },
     {
       "title": "@btm - Test Case 3 - Connecting Reservation",
       "status": "failed",
-      "duration": 30022,
+      "duration": 30631,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:59:44.399Z",
+      "startTime": "2026-12-24T23:38:03.237Z",
       "bookingCode": null,
       "error": {
         "summary": "Error: expect(received).toBe(expected) // Object.is equality",
@@ -75,21 +51,21 @@
     {
       "title": "@ctu - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 93420,
+      "duration": 91223,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:01:49.928Z",
+      "startTime": "2026-12-24T23:40:08.751Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.innerText: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('ul.dsl__items li').first().locator('span.dsc__amount-value')\n\n   at ../pages/ctu.js:189\n\n  187 |     async pilihJadwal() {\n  188 |         const first_jadwal = await this.jadwal_card.first();\n> 189 |         const harga_tiket = await first_jadwal.locator('span.dsc__amount-value').innerText();\n      |                                                                                  ^\n  190 |         await first_jadwal.locator('button:has-text(\"Pilih\")').first().click();\n  191 |\n  192 |         await this.page.waitForTimeout(2000);\n    at Ctu.pilihJadwal (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/ctu.js:189:82)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:47:29"
+        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.fill: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('#dcf-name')\n\n   at ../pages/ctu.js:206\n\n  204 |     async isiDataPenumpang(jml_penumpang, pemesan, penumpang) {\n  205 |         const penumpang_dewasa = penumpang.PenumpangDewasa;\n> 206 |         await this.nama_pemesan.fill(pemesan.NamaPemesan);\n      |                                 ^\n  207 |         await this.email_pemesan.fill(pemesan.Email);\n  208 |         await this.nohp_pemesan.fill(pemesan.NoHP);\n  209 |\n    at Ctu.isiDataPenumpang (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/ctu.js:206:33)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:59:23"
       }
     },
     {
       "title": "@ctu - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 91606,
+      "duration": 91372,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:04:58.492Z",
+      "startTime": "2026-12-24T23:43:15.090Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -99,33 +75,33 @@
     {
       "title": "@daytrans - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 92931,
+      "duration": 92437,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:08:09.184Z",
+      "startTime": "2026-12-24T23:46:24.360Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('[aria-label*=\"24 January 2027\"]')\n\n   at ../pages/daytrans.js:152\n\n  150 |\n  151 |         await this.tanggal_pergi.click();\n> 152 |         await tanggal_target.click();\n      |                              ^\n  153 |         await this.save_date_btn.click();\n  154 |     }\n  155 |\n    at Daytrans.isiTanggalPergi (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/daytrans.js:152:30)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:38:9"
+        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('[aria-label*=\"25 January 2027\"]')\n\n   at ../pages/daytrans.js:152\n\n  150 |\n  151 |         await this.tanggal_pergi.click();\n> 152 |         await tanggal_target.click();\n      |                              ^\n  153 |         await this.save_date_btn.click();\n  154 |     }\n  155 |\n    at Daytrans.isiTanggalPergi (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/daytrans.js:152:30)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:38:9"
       }
     },
     {
       "title": "@daytrans - Test Case 3 - Connecting Reservation",
       "status": "failed",
-      "duration": 93319,
+      "duration": 92436,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:11:22.364Z",
+      "startTime": "2026-12-24T23:49:35.718Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('[aria-label*=\"24 January 2027\"]')\n\n   at ../pages/daytrans.js:152\n\n  150 |\n  151 |         await this.tanggal_pergi.click();\n> 152 |         await tanggal_target.click();\n      |                              ^\n  153 |         await this.save_date_btn.click();\n  154 |     }\n  155 |\n    at Daytrans.isiTanggalPergi (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/daytrans.js:152:30)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:224:13"
+        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('[aria-label*=\"25 January 2027\"]')\n\n   at ../pages/daytrans.js:152\n\n  150 |\n  151 |         await this.tanggal_pergi.click();\n> 152 |         await tanggal_target.click();\n      |                              ^\n  153 |         await this.save_date_btn.click();\n  154 |     }\n  155 |\n    at Daytrans.isiTanggalPergi (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/daytrans.js:152:30)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:224:13"
       }
     },
     {
       "title": "@harumbsi - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 94136,
+      "duration": 93836,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:15:38.965Z",
+      "startTime": "2026-12-24T23:53:57.270Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -135,9 +111,9 @@
     {
       "title": "@harumbsi - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 93949,
+      "duration": 93797,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:18:49.091Z",
+      "startTime": "2026-12-24T23:57:06.733Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -145,47 +121,35 @@
       }
     },
     {
-      "title": "@joglosemar - Test Case 1 - One Way Trip",
-      "status": "failed",
-      "duration": 92244,
-      "browser": "chromium",
-      "startTime": "2026-12-24T00:23:03.740Z",
-      "bookingCode": null,
-      "error": {
-        "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: expect(locator).toHaveClass(expected) failed\n\nLocator: locator('div#load-container-payment')\nExpected pattern: /d-none/\nReceived string:  \"row mx-0\"\n\nCall log:\n  - Expect \"toHaveClass\" with timeout 120000ms\n  - waiting for locator('div#load-container-payment')\n    5 × locator resolved to <div class=\"row mx-0\" id=\"load-container-payment\">…</div>\n      - unexpected value \"row mx-0\"\n\n   at ../pages/joglosemar.js:112\n\n  110 |         const loader = await this.page.locator(`${element}`);\n  111 |         if (to_have) {\n> 112 |             await expect(loader).toHaveClass(new RegExp(loader_class), {timeout: 120000});\n      |                                  ^\n  113 |         } else {\n  114 |             await expect(loader).not.toHaveClass(new RegExp(loader_class), {timeout: 120000});\n  115 |         }\n    at Joglosemar.waitForLoader (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/joglosemar.js:112:34)\n    at Joglosemar.pilihMetodePembayaran (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/joglosemar.js:395:9)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:74:9"
-      }
-    },
-    {
-      "title": "@joglosemar - Test Case 2 - Round Trip",
-      "status": "failed",
-      "duration": 91941,
-      "browser": "chromium",
-      "startTime": "2026-12-24T00:25:36.761Z",
-      "bookingCode": null,
-      "error": {
-        "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: expect(locator).toHaveClass(expected) failed\n\nLocator: locator('div#load-container-price')\nExpected pattern: /d-none/\nReceived string:  \"row mx-0\"\n\nCall log:\n  - Expect \"toHaveClass\" with timeout 120000ms\n  - waiting for locator('div#load-container-price')\n    8 × locator resolved to <div class=\"row mx-0\" id=\"load-container-price\">…</div>\n      - unexpected value \"row mx-0\"\n\n   at ../pages/joglosemar.js:112\n\n  110 |         const loader = await this.page.locator(`${element}`);\n  111 |         if (to_have) {\n> 112 |             await expect(loader).toHaveClass(new RegExp(loader_class), {timeout: 120000});\n      |                                  ^\n  113 |         } else {\n  114 |             await expect(loader).not.toHaveClass(new RegExp(loader_class), {timeout: 120000});\n  115 |         }\n    at Joglosemar.waitForLoader (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/joglosemar.js:112:34)\n    at Joglosemar.validasiTotalHargaTiket (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/joglosemar.js:339:17)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:162:36"
-      }
-    },
-    {
       "title": "@kruzz - Test Case 3 - Connecting Reservation",
       "status": "failed",
-      "duration": 91236,
+      "duration": 94099,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:32:00.131Z",
+      "startTime": "2026-12-25T00:09:47.040Z",
+      "bookingCode": "BKRZ261225072S",
+      "error": {
+        "summary": "Test timeout of 90000ms exceeded.",
+        "detail": "Test timeout of 90000ms exceeded."
+      }
+    },
+    {
+      "title": "@kupuayu - Test Case 2 - Round Trip",
+      "status": "failed",
+      "duration": 92576,
+      "browser": "chromium",
+      "startTime": "2026-12-25T00:13:47.308Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('div.seat-blank').first()\n\n   at ../pages/kruzz.js:212\n\n  210 |         for(let i = 0; i < jml_penumpang; i++) {\n  211 |             await this.getPenumpangTerdaftar(i+1, n).click();\n> 212 |             await this.kursi_tersedia.nth(i+this.total_kursi_perarmada).click();\n      |                                                                         ^\n  213 |         }\n  214 |     }\n  215 |\n    at Kruzz.pilihKursi (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/kruzz.js:212:73)\n    at Kruzz.pilihKursiConnRes (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/kruzz.js:225:9)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:246:17"
+        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('div#users').nth(1).locator('li').first().locator('button:has-text(\"Pilih\")')\n\n   at ../pages/kupuayu.js:175\n\n  173 |         const first_jadwal = await this.jadwal_plg_card.first();\n  174 |         const harga_tiket = await first_jadwal.locator('p:has-text(\"Rp\")').innerText();\n> 175 |         await first_jadwal.locator('button:has-text(\"Pilih\")').click();\n      |                                                                ^\n  176 |         return harga_tiket;\n  177 |     }\n  178 |\n    at Kupuayu.pilihJadwalPulang (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/kupuayu.js:175:64)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:142:37"
       }
     },
     {
       "title": "@minanga - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 93956,
+      "duration": 93874,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:37:23.578Z",
+      "startTime": "2026-12-25T00:16:56.088Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -195,9 +159,9 @@
     {
       "title": "@minanga - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 93973,
+      "duration": 93717,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:40:33.786Z",
+      "startTime": "2026-12-25T00:20:05.827Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -205,23 +169,11 @@
       }
     },
     {
-      "title": "@mstrans - Test Case 1 - One Way Trip",
-      "status": "failed",
-      "duration": 66150,
-      "browser": "chromium",
-      "startTime": "2026-12-24T00:44:07.473Z",
-      "bookingCode": null,
-      "error": {
-        "summary": "Error: expect(locator).toBeVisible() failed",
-        "detail": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('section[data-wl-section-type=\"OrderDetail\"]').locator('h2:has-text(\"Detail Pesanan\")')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" with timeout 5000ms\n  - waiting for locator('section[data-wl-section-type=\"OrderDetail\"]').locator('h2:has-text(\"Detail Pesanan\")')\n\n  88 |\n  89 |         for (const locator of Object.values(bookedPageElements)) {\n> 90 |             await expect(locator).toBeVisible();\n     |                                   ^\n  91 |         }\n  92 |\n  93 |         await web.validasiTotalHargaTiket(harga_tiket, jml_penumpang, expected_total_tiket, \"success-page\", site.data.BiayaLainnya);\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:90:35"
-      }
-    },
-    {
       "title": "@putraremaja - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 90989,
+      "duration": 90886,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:49:18.001Z",
+      "startTime": "2026-12-25T00:27:57.397Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -231,9 +183,9 @@
     {
       "title": "@putraremaja - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 90990,
+      "duration": 90864,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:52:23.664Z",
+      "startTime": "2026-12-25T00:31:02.385Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -243,9 +195,9 @@
     {
       "title": "@raputri - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 94056,
+      "duration": 93927,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:55:31.663Z",
+      "startTime": "2026-12-25T00:34:09.842Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -255,9 +207,9 @@
     {
       "title": "@raputri - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 94256,
+      "duration": 93931,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:58:42.107Z",
+      "startTime": "2026-12-25T00:37:19.700Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -265,35 +217,11 @@
       }
     },
     {
-      "title": "@riyan - Test Case 1 - One Way Trip",
-      "status": "failed",
-      "duration": 93371,
-      "browser": "chromium",
-      "startTime": "2026-12-24T01:01:52.140Z",
-      "bookingCode": null,
-      "error": {
-        "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.innerText: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('div#users li').first().locator('div.harga > p').first()\n\n   at ../pages/riyan.js:163\n\n  161 |\n  162 |         const first_jadwal = await this.jadwal_card.first();\n> 163 |         const harga_tiket = await first_jadwal.locator('div.harga > p').first().innerText();\n      |                                                                                 ^\n  164 |         await first_jadwal.locator('button:has-text(\"Pilih\")').first().click();\n  165 |         return harga_tiket;\n  166 |     }\n    at Riyan.pilihJadwal (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/riyan.js:163:81)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:47:29"
-      }
-    },
-    {
-      "title": "@riyan - Test Case 2 - Round Trip",
-      "status": "failed",
-      "duration": 93395,
-      "browser": "chromium",
-      "startTime": "2026-12-24T01:05:01.781Z",
-      "bookingCode": null,
-      "error": {
-        "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('div#users li').first().locator('button:has-text(\"Pilih\")').first()\n    - locator resolved to <button data-i18n=\"scheduleSelect\" class=\"btn text-white first-bg-color h-100 fs-14 shadow br-button text-uppercase\" onclick=\"sendJadwalpp('513',↵                                                            '537',↵                                                            'BUNTU',↵                                                            'TERMINAL KLATEN',↵                                                            '771',↵                                                            '120000',↵        …>Pilih</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is not visible\n    - retrying click action\n      - waiting 100ms\n    151 × waiting for element to be visible, enabled and stable\n        - element is not visible\n      - retrying click action\n        - waiting 500ms\n\n   at ../pages/riyan.js:164\n\n  162 |         const first_jadwal = await this.jadwal_card.first();\n  163 |         const harga_tiket = await first_jadwal.locator('div.harga > p').first().innerText();\n> 164 |         await first_jadwal.locator('button:has-text(\"Pilih\")').first().click();\n      |                                                                        ^\n  165 |         return harga_tiket;\n  166 |     }\n  167 |\n    at Riyan.pilihJadwal (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/riyan.js:164:72)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:140:33"
-      }
-    },
-    {
       "title": "@royalkencana - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 94034,
+      "duration": 93740,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:08:11.851Z",
+      "startTime": "2026-12-25T00:41:37.465Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -303,9 +231,9 @@
     {
       "title": "@royalkencana - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 93927,
+      "duration": 93820,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:11:21.944Z",
+      "startTime": "2026-12-25T00:44:47.014Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -315,9 +243,9 @@
     {
       "title": "@sadya - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 93469,
+      "duration": 93616,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:14:56.223Z",
+      "startTime": "2026-12-25T00:48:18.554Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -327,9 +255,9 @@
     {
       "title": "@sadya - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 93730,
+      "duration": 93822,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:18:05.547Z",
+      "startTime": "2026-12-25T00:51:27.647Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -339,45 +267,45 @@
     {
       "title": "@semeru - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 91553,
+      "duration": 91292,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:22:57.282Z",
+      "startTime": "2026-12-25T00:57:44.482Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
-        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('div.ss-option:has-text(\"BEKASI\")').nth(1)\n    - locator resolved to <div class=\"ss-option\" data-id=\"64349604\">AGEN JATIWARNA, Bekasi</div>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not stable\n    - retrying click action\n    - waiting 20ms\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  2 × retrying click action\n      - waiting 100ms\n      - waiting for element to be visible, enabled and stable\n      - element is not visible\n  169 × retrying click action\n        - waiting 500ms\n        - waiting for element to be visible, enabled and stable\n        - element is not visible\n  - retrying click action\n    - waiting 500ms\n\n   at ../pages/semeru.js:72\n\n  70 |     async isiTujuan(value) {\n  71 |         await this.tujuan.click();\n> 72 |         await this.page.locator(`div.ss-option:has-text(\"${value}\")`).nth(1).click();\n     |                                                                              ^\n  73 |     }\n  74 |\n  75 |     async isiTanggalPergi(value) {\n    at Semeru.isiTujuan (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/semeru.js:72:78)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:36:9"
+        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('div.ss-option:has-text(\"BEKASI\")').nth(1)\n    - locator resolved to <div class=\"ss-option\" data-id=\"75029003\">AGEN JATIWARNA, Bekasi</div>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is not stable\n    - retrying click action\n    - waiting 20ms\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  2 × retrying click action\n      - waiting 100ms\n      - waiting for element to be visible, enabled and stable\n      - element is not visible\n  168 × retrying click action\n        - waiting 500ms\n        - waiting for element to be visible, enabled and stable\n        - element is not visible\n  - retrying click action\n    - waiting 500ms\n\n   at ../pages/semeru.js:72\n\n  70 |     async isiTujuan(value) {\n  71 |         await this.tujuan.click();\n> 72 |         await this.page.locator(`div.ss-option:has-text(\"${value}\")`).nth(1).click();\n     |                                                                              ^\n  73 |     }\n  74 |\n  75 |     async isiTanggalPergi(value) {\n    at Semeru.isiTujuan (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/semeru.js:72:78)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:36:9"
       }
     },
     {
       "title": "@sunjaya - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 450,
+      "duration": 95151,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:24:32.784Z",
+      "startTime": "2026-12-25T01:00:53.846Z",
       "bookingCode": null,
       "error": {
-        "summary": "Error: page.goto: net::ERR_CONNECTION_REFUSED at https://www.sunjayaabadi.com/",
-        "detail": "Error: page.goto: net::ERR_CONNECTION_REFUSED at https://www.sunjayaabadi.com/\nCall log:\n  - navigating to \"https://www.sunjayaabadi.com/\", waiting until \"load\"\n\n  16 |         const web = new site.locator(page);\n  17 |\n> 18 |         await page.goto(site.urls[ENV]);\n     |                    ^\n  19 |\n  20 |         await clearBrowserState(page);\n  21 |\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:18:20"
+        "summary": "Test timeout of 90000ms exceeded.",
+        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('select#asal + div')\n\n   at ../pages/sunjaya.js:129\n\n  127 |\n  128 |     async isiKeberangkatan(value) {\n> 129 |         await this.keberangkatan_field.click();\n      |                                        ^\n  130 |         await this.dropdown_keberangkatan.locator(`div.ss-option:text-is(\"${value}\")`).click();\n  131 |     }\n  132 |\n    at Sunjaya.isiKeberangkatan (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/sunjaya.js:129:40)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:34:19"
       }
     },
     {
       "title": "@sunjaya - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 409,
+      "duration": 94813,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:24:35.252Z",
+      "startTime": "2026-12-25T01:04:05.477Z",
       "bookingCode": null,
       "error": {
-        "summary": "Error: page.goto: net::ERR_CONNECTION_REFUSED at https://www.sunjayaabadi.com/",
-        "detail": "Error: page.goto: net::ERR_CONNECTION_REFUSED at https://www.sunjayaabadi.com/\nCall log:\n  - navigating to \"https://www.sunjayaabadi.com/\", waiting until \"load\"\n\n  113 |             const web = new site.locator(page);\n  114 |\n> 115 |             await page.goto(site.urls[ENV]);\n      |                        ^\n  116 |\n  117 |             await clearBrowserState(page);\n  118 |\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:115:24"
+        "summary": "Test timeout of 90000ms exceeded.",
+        "detail": "Test timeout of 90000ms exceeded.\n\nError: locator.click: Test timeout of 90000ms exceeded.\nCall log:\n  - waiting for locator('select#asal + div')\n\n   at ../pages/sunjaya.js:129\n\n  127 |\n  128 |     async isiKeberangkatan(value) {\n> 129 |         await this.keberangkatan_field.click();\n      |                                        ^\n  130 |         await this.dropdown_keberangkatan.locator(`div.ss-option:text-is(\"${value}\")`).click();\n  131 |     }\n  132 |\n    at Sunjaya.isiKeberangkatan (/home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/pages/sunjaya.js:129:40)\n    at /home/runner/work/Automate-Testing-WL-TBK/Automate-Testing-WL-TBK/tests/reservasi_test.spec.js:123:23"
       }
     },
     {
       "title": "@transkita - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 93771,
+      "duration": 93746,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:26:11.386Z",
+      "startTime": "2026-12-25T01:07:15.479Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -387,9 +315,9 @@
     {
       "title": "@transkita - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 93778,
+      "duration": 93593,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:29:21.213Z",
+      "startTime": "2026-12-25T01:10:24.779Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -399,9 +327,9 @@
     {
       "title": "@trikusuma - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 91674,
+      "duration": 91490,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:32:30.107Z",
+      "startTime": "2026-12-25T01:13:32.733Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -411,9 +339,9 @@
     {
       "title": "@trikusuma - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 91757,
+      "duration": 91497,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:35:37.920Z",
+      "startTime": "2026-12-25T01:16:39.569Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -423,9 +351,9 @@
     {
       "title": "@wbtrans - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 91947,
+      "duration": 91608,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:38:46.166Z",
+      "startTime": "2026-12-25T01:19:46.784Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -435,9 +363,9 @@
     {
       "title": "@wbtrans - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 91912,
+      "duration": 91623,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:41:54.741Z",
+      "startTime": "2026-12-25T01:22:54.306Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -447,9 +375,9 @@
     {
       "title": "@ztrans - Test Case 1 - One Way Trip",
       "status": "failed",
-      "duration": 91787,
+      "duration": 91909,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:47:32.412Z",
+      "startTime": "2026-12-25T01:29:59.252Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -459,9 +387,9 @@
     {
       "title": "@ztrans - Test Case 2 - Round Trip",
       "status": "failed",
-      "duration": 92025,
+      "duration": 91993,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:50:41.613Z",
+      "startTime": "2026-12-25T01:33:08.068Z",
       "bookingCode": null,
       "error": {
         "summary": "Test timeout of 90000ms exceeded.",
@@ -469,336 +397,390 @@
       }
     },
     {
+      "title": "@joglosemar - Test Case 1 - One Way Trip",
+      "status": "flaky",
+      "duration": 55602,
+      "browser": "chromium",
+      "startTime": "2026-12-25T00:01:12.225Z",
+      "bookingCode": "BJGS261225DKFZ",
+      "error": null
+    },
+    {
+      "title": "@kruzz - Test Case 2 - Round Trip",
+      "status": "flaky",
+      "duration": 66721,
+      "browser": "chromium",
+      "startTime": "2026-12-25T00:07:07.476Z",
+      "bookingCode": "BKRZ261225UJ75",
+      "error": null
+    },
+    {
+      "title": "@pelitamas - Test Case 2 - Round Trip",
+      "status": "flaky",
+      "duration": 22367,
+      "browser": "chromium",
+      "startTime": "2026-12-25T00:26:01.715Z",
+      "bookingCode": "BPLS261225PQMS",
+      "error": null
+    },
+    {
+      "title": "@selamat - Test Case 1 - One Way Trip",
+      "status": "flaky",
+      "duration": 24481,
+      "browser": "chromium",
+      "startTime": "2026-12-25T00:55:46.080Z",
+      "bookingCode": "BSLT261225U34T",
+      "error": null
+    },
+    {
+      "title": "@wisatakomodo - Test Case 2 - Round Trip",
+      "status": "flaky",
+      "duration": 39222,
+      "browser": "chromium",
+      "startTime": "2026-12-25T01:26:29.839Z",
+      "bookingCode": "BWKM261225LFMA",
+      "error": null
+    },
+    {
       "title": "@adibuzz - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 31011,
+      "duration": 29816,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:41:15.626Z",
-      "bookingCode": "BADI2612247DFS",
+      "startTime": "2026-12-24T23:22:46.920Z",
+      "bookingCode": "BADI2612257W8L",
       "error": null
     },
     {
       "title": "@adibuzz - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 43633,
+      "duration": 41092,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:41:47.817Z",
-      "bookingCode": "BADI2612241KWB",
+      "startTime": "2026-12-24T23:23:17.801Z",
+      "bookingCode": "BADI261225DR3F",
       "error": null
     },
     {
       "title": "@ans - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 32048,
+      "duration": 32129,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:42:32.870Z",
-      "bookingCode": "BANS261224RM4T",
+      "startTime": "2026-12-24T23:24:00.076Z",
+      "bookingCode": "BANS2612251DKA",
       "error": null
     },
     {
       "title": "@ans - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 40599,
+      "duration": 42883,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:43:06.741Z",
-      "bookingCode": "BANS261224VR3T",
+      "startTime": "2026-12-24T23:24:33.765Z",
+      "bookingCode": "BANS261225JVEM",
       "error": null
     },
     {
       "title": "@aoshuttle - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 19092,
+      "duration": 20445,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:43:49.426Z",
-      "bookingCode": "BAOS261224OU0S",
+      "startTime": "2026-12-24T23:25:18.518Z",
+      "bookingCode": "BAOS261225URYT",
       "error": null
     },
     {
       "title": "@aoshuttle - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 22538,
+      "duration": 21927,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:44:09.416Z",
-      "bookingCode": "BAOS261224DSYT",
+      "startTime": "2026-12-24T23:25:39.758Z",
+      "bookingCode": "BAOS261225K84N",
+      "error": null
+    },
+    {
+      "title": "@ats - Test Case 1 - One Way Trip",
+      "status": "passed",
+      "duration": 35288,
+      "browser": "chromium",
+      "startTime": "2026-12-24T23:29:11.726Z",
+      "bookingCode": "BATS261225OJEB",
       "error": null
     },
     {
       "title": "@banyumili - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 31378,
+      "duration": 28851,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:51:42.010Z",
-      "bookingCode": "BBYM2612240K3T",
+      "startTime": "2026-12-24T23:32:54.556Z",
+      "bookingCode": "BBYM261225RGT5",
       "error": null
     },
     {
       "title": "@banyumili - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 37456,
+      "duration": 37102,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:52:14.938Z",
-      "bookingCode": "BBYM261224P1QE",
+      "startTime": "2026-12-24T23:33:24.829Z",
+      "bookingCode": "BBYM261225USAB",
       "error": null
     },
     {
       "title": "@baraya - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 58324,
+      "duration": 21049,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:52:54.436Z",
-      "bookingCode": "BBRT261224PDYG",
+      "startTime": "2026-12-24T23:34:03.831Z",
+      "bookingCode": "BBRT261225OJ7G",
       "error": null
     },
     {
       "title": "@baraya - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 35577,
+      "duration": 52914,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:53:54.671Z",
-      "bookingCode": "BBRT2612246DMB",
+      "startTime": "2026-12-24T23:34:26.290Z",
+      "bookingCode": "BBRT261225O3M4",
+      "error": null
+    },
+    {
+      "title": "@besttrans - Test Case 1 - One Way Trip",
+      "status": "passed",
+      "duration": 30120,
+      "browser": "chromium",
+      "startTime": "2026-12-24T23:35:21.251Z",
+      "bookingCode": "BBST261225DRBH",
       "error": null
     },
     {
       "title": "@besttrans - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 33561,
+      "duration": 38592,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:57:44.185Z",
-      "bookingCode": "BBST261224O6PL",
+      "startTime": "2026-12-24T23:35:52.565Z",
+      "bookingCode": "BBST261225U19S",
       "error": null
     },
     {
       "title": "@binasarana - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 24192,
+      "duration": 24400,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:58:19.244Z",
-      "bookingCode": "BBSS2612240RYG",
+      "startTime": "2026-12-24T23:36:32.571Z",
+      "bookingCode": "BBSS261225PLR3",
       "error": null
     },
     {
       "title": "@btm - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 28981,
+      "duration": 31182,
       "browser": "chromium",
-      "startTime": "2026-12-23T23:58:44.370Z",
-      "bookingCode": "BBTM261224CLRN",
+      "startTime": "2026-12-24T23:36:57.876Z",
+      "bookingCode": "BBTM261225O6QN",
       "error": null
     },
     {
       "title": "@gracias - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 26169,
+      "duration": 29639,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:12:59.297Z",
-      "bookingCode": "BGRS261224W2RS",
+      "startTime": "2026-12-24T23:51:11.152Z",
+      "bookingCode": "BGRS26122517A5",
       "error": null
     },
     {
       "title": "@gracias - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 36031,
+      "duration": 39549,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:13:26.704Z",
-      "bookingCode": "BGRS261224U6EA",
+      "startTime": "2026-12-24T23:51:41.902Z",
+      "bookingCode": "BGRS261225VLAH",
       "error": null
     },
     {
       "title": "@jackal - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 38594,
+      "duration": 31441,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:20:24.058Z",
-      "bookingCode": "BJKL261224X3FT",
+      "startTime": "2026-12-24T23:58:41.406Z",
+      "bookingCode": "BJKL261225JKAH",
       "error": null
     },
     {
       "title": "@jackal - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 48317,
+      "duration": 41758,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:21:04.393Z",
-      "bookingCode": "BJKL2612242ES4",
+      "startTime": "2026-12-24T23:59:14.225Z",
+      "bookingCode": "BJKL26122568SN",
+      "error": null
+    },
+    {
+      "title": "@joglosemar - Test Case 2 - Round Trip",
+      "status": "passed",
+      "duration": 87034,
+      "browser": "chromium",
+      "startTime": "2026-12-25T00:02:09.338Z",
+      "bookingCode": "BJGS26122507GB",
       "error": null
     },
     {
       "title": "@kpm - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 25972,
+      "duration": 23942,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:27:11.434Z",
-      "bookingCode": "BKPM261224D8NZ",
+      "startTime": "2026-12-25T00:03:38.397Z",
+      "bookingCode": "BKPM261225C1K8",
       "error": null
     },
     {
       "title": "@kpm - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 34721,
+      "duration": 33190,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:27:38.284Z",
-      "bookingCode": "BKPM2612241DMN",
+      "startTime": "2026-12-25T00:04:03.063Z",
+      "bookingCode": "BKPM261225JQST",
       "error": null
     },
     {
       "title": "@kruzz - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 57684,
+      "duration": 45726,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:28:14.075Z",
-      "bookingCode": "BKRZ261224D8EZ",
-      "error": null
-    },
-    {
-      "title": "@kruzz - Test Case 2 - Round Trip",
-      "status": "passed",
-      "duration": 62963,
-      "browser": "chromium",
-      "startTime": "2026-12-24T00:29:12.979Z",
-      "bookingCode": "BKRZ261224IRYA",
+      "startTime": "2026-12-25T00:04:37.250Z",
+      "bookingCode": "BKRZ261225J1S5",
       "error": null
     },
     {
       "title": "@kupuayu - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 47846,
+      "duration": 48798,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:33:33.235Z",
-      "bookingCode": "BKKA261224D28N",
-      "error": null
-    },
-    {
-      "title": "@kupuayu - Test Case 2 - Round Trip",
-      "status": "passed",
-      "duration": 83549,
-      "browser": "chromium",
-      "startTime": "2026-12-24T00:34:22.542Z",
-      "bookingCode": "BKKA2612242GTZ",
+      "startTime": "2026-12-25T00:11:23.037Z",
+      "bookingCode": "BKKA261225UFSB",
       "error": null
     },
     {
       "title": "@mrtrans - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 22712,
+      "duration": 22583,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:42:08.867Z",
-      "bookingCode": "BMRT261224CW9A",
+      "startTime": "2026-12-25T00:21:40.524Z",
+      "bookingCode": "BMRT261225VR3Y",
+      "error": null
+    },
+    {
+      "title": "@mstrans - Test Case 1 - One Way Trip",
+      "status": "passed",
+      "duration": 26298,
+      "browser": "chromium",
+      "startTime": "2026-12-25T00:22:03.983Z",
+      "bookingCode": "BMST261225IJLH",
       "error": null
     },
     {
       "title": "@mstrans - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 32543,
+      "duration": 27668,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:45:15.913Z",
-      "bookingCode": "BMST261224UKQA",
+      "startTime": "2026-12-25T00:22:31.095Z",
+      "bookingCode": "BMST261225UM4N",
       "error": null
     },
     {
       "title": "@namaste - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 25684,
+      "duration": 24828,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:45:49.683Z",
-      "bookingCode": "BNMS261224IPKE",
+      "startTime": "2026-12-25T00:22:59.832Z",
+      "bookingCode": "BNMS261225PDRS",
       "error": null
     },
     {
       "title": "@namaste - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 36696,
+      "duration": 35178,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:46:16.667Z",
-      "bookingCode": "BNMS261224JLSB",
+      "startTime": "2026-12-25T00:23:25.805Z",
+      "bookingCode": "BNMS2612256QEG",
       "error": null
     },
     {
       "title": "@pelitamas - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 25906,
+      "duration": 25218,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:46:55.084Z",
-      "bookingCode": "BPLS261224KSYT",
+      "startTime": "2026-12-25T00:24:02.320Z",
+      "bookingCode": "BPLS26122504AN",
       "error": null
     },
     {
-      "title": "@pelitamas - Test Case 2 - Round Trip",
+      "title": "@riyan - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 22260,
+      "duration": 28152,
       "browser": "chromium",
-      "startTime": "2026-12-24T00:47:21.961Z",
-      "bookingCode": "BPLS26122406MN",
+      "startTime": "2026-12-25T00:38:54.681Z",
+      "bookingCode": "BRYN261225PKXH",
+      "error": null
+    },
+    {
+      "title": "@riyan - Test Case 2 - Round Trip",
+      "status": "passed",
+      "duration": 37955,
+      "browser": "chromium",
+      "startTime": "2026-12-25T00:39:23.778Z",
+      "bookingCode": "BRYN261225IJNZ",
       "error": null
     },
     {
       "title": "@sabila - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 23705,
+      "duration": 21534,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:12:56.952Z",
-      "bookingCode": "BSBL261224DMTH",
+      "startTime": "2026-12-25T00:46:21.768Z",
+      "bookingCode": "BSBL261225UELZ",
       "error": null
     },
     {
       "title": "@sariharum - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 31051,
+      "duration": 29621,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:19:40.368Z",
-      "bookingCode": "BSRH2612246VFG",
+      "startTime": "2026-12-25T00:53:02.404Z",
+      "bookingCode": "BSRH261225UFSY",
       "error": null
     },
     {
       "title": "@sariharum - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 43032,
+      "duration": 38462,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:20:12.665Z",
-      "bookingCode": "BSRH2612240KQ4",
-      "error": null
-    },
-    {
-      "title": "@selamat - Test Case 1 - One Way Trip",
-      "status": "passed",
-      "duration": 25589,
-      "browser": "chromium",
-      "startTime": "2026-12-24T01:20:57.332Z",
-      "bookingCode": "BSLT261224EX3S",
+      "startTime": "2026-12-25T00:53:33.132Z",
+      "bookingCode": "BSRH261225KQW8",
       "error": null
     },
     {
       "title": "@wisatakomodo - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 29263,
+      "duration": 26245,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:43:29.016Z",
-      "bookingCode": "BWKM261224DA5B",
-      "error": null
-    },
-    {
-      "title": "@wisatakomodo - Test Case 2 - Round Trip",
-      "status": "passed",
-      "duration": 39551,
-      "browser": "chromium",
-      "startTime": "2026-12-24T01:43:59.225Z",
-      "bookingCode": "BWKM2612247L3N",
+      "startTime": "2026-12-25T01:24:28.040Z",
+      "bookingCode": "BWKM2612258Y4G",
       "error": null
     },
     {
       "title": "@yantigroup - Test Case 1 - One Way Trip",
       "status": "passed",
-      "duration": 32176,
+      "duration": 30870,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:44:39.927Z",
-      "bookingCode": "BYGS261224IQF5",
+      "startTime": "2026-12-25T01:27:10.143Z",
+      "bookingCode": "BYGS2612256JPM",
       "error": null
     },
     {
       "title": "@yantigroup - Test Case 2 - Round Trip",
       "status": "passed",
-      "duration": 42001,
+      "duration": 41043,
       "browser": "chromium",
-      "startTime": "2026-12-24T01:45:13.624Z",
-      "bookingCode": "BYGS261224UPFA",
+      "startTime": "2026-12-25T01:27:42.198Z",
+      "bookingCode": "BYGS261225UCFB",
       "error": null
     }
   ]
